@@ -2,7 +2,7 @@
 
 **POST http://api.audiencelogy.com/adxapiv2/generic**
 
-This creates a new advertiser for your network.
+This creates a new user for your network.
 
 **Parameters**
 
