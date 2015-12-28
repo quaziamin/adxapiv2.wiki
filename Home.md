@@ -1,4 +1,4 @@
-# Advertiser Endpoints
+# New User Endpoints
 
 **POST http://api.audiencelogy.com/adxapiv2/generic**
 
@@ -6,7 +6,7 @@ This creates a new advertiser for your network.
 
 **Parameters**
 
-You should post the properties . For example, the following could be used to create a new advertiser:
+You should post the properties . For example, the following could be used to create a new user:
 
         {
 	"RequestType": "Registration",
